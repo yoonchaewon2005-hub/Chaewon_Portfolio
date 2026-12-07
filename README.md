@@ -18,7 +18,7 @@ assets/             이미지 (아래 표대로 피그마에서 내보내기)
 | 파일 | 피그마 위치 (프레임 › 레이어) |
 |---|---|
 | `assets/logo.png` | main › Little Spark 로고 (`image 2633`, 상단 가운데) |
-| `assets/profile.png` | main › `IMG_0084 1` (프로필 사진) |
+| `assets/profile.jpg` | main › `IMG_0084 1` (프로필 사진) |
 | `assets/titles/compass.png` | main › Works › Compass 필기체 (`image 133`) |
 | `assets/titles/10x10.png` | main › Works › 10x10 Icon Redesign 필기체 (`image 116`) |
 | `assets/titles/new-app-service.png` | main › Works › New App Service 필기체 (`image 126`) |
