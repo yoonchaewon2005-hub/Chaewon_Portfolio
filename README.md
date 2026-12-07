@@ -55,6 +55,8 @@ assets/             이미지 (아래 표대로 피그마에서 내보내기)
 - 표지: `assets/cover.jpg`(사진), `assets/hero-logo.png`(손글씨 로고). 로고가 써지는 속도는 `js/logo-write.js`의 `SPEED`로 조절합니다.
 - 상세 화면 오른쪽 위 Little Spark 로고를 누르면 첫 화면 맨 위로 돌아갑니다.
 
+> CSS나 JS를 고친 뒤에는 `index.html`에서 `style.css?v=…`, `main.js?v=…` 뒤 숫자를 바꿔 주세요. 브라우저가 예전 파일(캐시)을 쓰지 않고 새 파일을 받아옵니다.
+
 ## 3. GitHub Pages로 배포
 
 1. GitHub에서 새 저장소를 만듭니다. 이름을 `아이디.github.io`로 하면 주소가 `https://아이디.github.io`가 됩니다.
