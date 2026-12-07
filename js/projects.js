@@ -11,8 +11,9 @@
  *  titleImg : (UI/UX 탭 전용) 왼쪽 필기체 타이틀 이미지
  *  titleImgWidth : 타이틀 이미지 폭 (피그마 px 기준)
  *  summary  : (UI/UX 탭 전용) 타이틀 이미지 아래 소개 문구
+ *  noDetail : true면 상세 페이지 없이 카드만 보여 줌
  *  detail   : 상세 화면 정보
- *     title, desc, link(View Work 버튼 주소, 비우면 버튼 숨김)
+ *     title, desc, link(View Work 버튼 주소. 버튼은 EDITORIAL 외 작업에 항상 표시)
  *     images : 상세 이미지 배열 (비우면 thumb 사용, 4장이면 2×2 그리드)
  *     meta   : [라벨, 내용] 목록
  */
@@ -221,13 +222,7 @@ const PROJECTS = [
     title: "아이콘 디자인",
     tag: "Icon",
     thumb: "assets/works/icon.png",
-    detail: {
-      title: "아이콘 디자인",
-      desc: "",
-      link: "",
-      images: [],
-      meta: [],
-    },
+    noDetail: true, // 상세 페이지 없음 (카드만 표시)
   },
 
   /* ---------------- VIDEO ---------------- */

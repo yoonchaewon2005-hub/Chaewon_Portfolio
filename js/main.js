@@ -42,9 +42,10 @@
 
   /* ---------- 카드 ---------- */
   function card(p) {
-    const a = document.createElement("a");
-    a.className = "card";
-    a.href = "#/work/" + p.id;
+    // 상세 페이지가 없는 작업은 클릭되지 않는 카드로 표시
+    const a = document.createElement(p.noDetail ? "div" : "a");
+    a.className = "card" + (p.noDetail ? " is-static" : "");
+    if (!p.noDetail) a.href = "#/work/" + p.id;
     const thumb = document.createElement("div");
     thumb.className = "card-thumb";
     thumb.appendChild(makeImg(p.thumb, p.title));
@@ -92,7 +93,10 @@
   /* ---------- 상세 ---------- */
   function openDetail(id) {
     const p = PROJECTS.find((x) => x.id === id);
-    if (!p) return closeDetail();
+    if (!p || p.noDetail) {
+      if (location.hash.startsWith("#/work/")) history.replaceState(null, "", "#works");
+      return closeDetail();
+    }
     const d = p.detail || {};
     if (p.category !== currentTab) render(p.category);
 
@@ -105,8 +109,15 @@
     titleEl.textContent = d.title || p.title;
     descEl.textContent = d.desc || "";
     descEl.hidden = !d.desc;
-    linkEl.hidden = !d.link;
-    if (d.link) linkEl.href = d.link;
+    // View Work 버튼: 피그마처럼 EDITORIAL 외 작업에 항상 표시
+    linkEl.hidden = p.category === "editorial";
+    if (d.link) {
+      linkEl.href = d.link;
+      linkEl.removeAttribute("aria-disabled");
+    } else {
+      linkEl.removeAttribute("href"); // 주소를 넣기 전에는 눌러도 이동하지 않음
+      linkEl.setAttribute("aria-disabled", "true");
+    }
 
     metaEl.innerHTML = (d.meta || [])
       .map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`)

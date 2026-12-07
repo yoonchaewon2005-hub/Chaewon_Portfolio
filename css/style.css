@@ -160,6 +160,10 @@ h2, p { margin: 0; }
 .card-title { font-size: max(calc(25 * var(--u)), 15px); font-weight: 600; transition: color .2s; }
 .card-tag { font-size: max(calc(20 * var(--u)), 13px); flex-shrink: 0; }
 .card:hover .card-title { color: var(--accent); }
+/* 상세 페이지가 없는 카드: 클릭/호버 효과 없음 */
+.card.is-static { cursor: default; }
+.card.is-static:hover .card-thumb img { transform: none; }
+.card.is-static:hover .card-title { color: inherit; }
 
 /* ---------- Footer ---------- */
 .site-footer { margin-top: calc(275 * var(--u)); padding-bottom: calc(62 * var(--u)); }
@@ -194,17 +198,16 @@ h2, p { margin: 0; }
           mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M4 16 16 4M7 4h9v9' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 
-/* ---------- Top button ---------- */
+/* ---------- Top button (피그마 TopButton 컴포넌트) ---------- */
 .top-btn {
   position: fixed; right: max(calc(56 * var(--u)), 16px); bottom: 40px; z-index: 10;
   width: 44px; height: 44px; border-radius: 50%;
-  display: grid; place-items: center;
-  background: var(--sub); color: #000;
+  -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px);
   opacity: 0; pointer-events: none; transform: translateY(8px);
-  transition: opacity .3s, transform .3s, background .2s;
+  transition: opacity .3s, transform .3s;
 }
+.top-btn svg { display: block; width: 100%; height: 100%; }
 .top-btn.is-visible { opacity: 1; pointer-events: auto; transform: none; }
-.top-btn:hover { background: var(--accent); }
 
 /* ---------- Detail overlay ---------- */
 .detail {
@@ -250,17 +253,27 @@ h2, p { margin: 0; }
   margin-top: calc(22 * var(--u));
   font-size: max(calc(23 * var(--u)), 15px); line-height: 1.6;
 }
+/* View Work 버튼 (피그마 view work button_hover 컴포넌트: 188×54, 호버 시 #d996e3) */
 .view-work {
   margin-top: calc(54 * var(--u));
   align-self: flex-start;
-  display: inline-flex; align-items: center; gap: 14px;
+  display: inline-flex; align-items: center; justify-content: space-between;
+  width: max(calc(188 * var(--u)), 118px);
   height: max(calc(54 * var(--u)), 40px);
-  padding-inline: max(calc(19 * var(--u)), 14px) max(calc(22 * var(--u)), 14px);
+  padding-inline: max(calc(19 * var(--u)), 13px) max(calc(19.5 * var(--u)), 13px);
   border: 1px solid var(--fg); border-radius: 999px;
-  font-size: max(calc(25 * var(--u)), 15px); font-weight: 500;
-  transition: background .2s, border-color .2s;
+  color: var(--fg);
+  font-size: max(calc(25 * var(--u)), 15px); font-weight: 500; line-height: 1;
+  cursor: pointer;
+  transition: background-color .2s, border-color .2s;
 }
+.view-work-icon {
+  width: max(calc(18.35 * var(--u)), 11px); height: auto; flex-shrink: 0;
+  overflow: visible;
+}
+.view-work-icon path { stroke-width: 1; vector-effect: non-scaling-stroke; transition: stroke-width .2s; }
 .view-work:hover { background: var(--accent); border-color: var(--accent); }
+.view-work:hover .view-work-icon path { stroke-width: 2; }
 .view-work[hidden] { display: none; }
 .detail-meta {
   margin-top: auto; padding-top: calc(60 * var(--u));
