@@ -88,7 +88,6 @@ em { font-style: normal; }
 
   .stage-top { height: calc(3659 * var(--u)); }
 
-  .hero-logo { width: calc(876 * var(--u)); height: calc(238 * var(--u)); }
   .profile-photo { width: calc(539 * var(--u)); height: calc(674 * var(--u)); object-fit: cover; }
 
   /* Education / Experiences: 연도 x0, 내용 x147, 줄 간격 30 */
@@ -136,6 +135,20 @@ em { font-style: normal; }
 }
 
 /* ---------- 공통 (데스크톱·모바일) ---------- */
+/* 표지 사진 + 손글씨 로고 */
+.hero-cover { overflow: hidden; }
+.hero-cover img { width: 100%; height: 100%; object-fit: cover; }
+.header-left, .header-right { z-index: 1; }
+.hero-logo img, .write-svg { display: block; width: 100%; height: 100%; }
+.write-svg mask path {
+  fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round;
+  stroke-dasharray: 1 1; stroke-dashoffset: 1;
+}
+.hero-logo.is-writing .write-svg mask path {
+  animation: ls-write var(--dur) cubic-bezier(.4, .1, .6, .9) var(--start) forwards;
+}
+@keyframes ls-write { to { stroke-dashoffset: 0; } }
+
 .card { display: block; }
 .card-thumb { overflow: hidden; background: #111; }
 .card-thumb img, .card-thumb .img-missing { width: 100%; height: 100%; object-fit: cover; }
@@ -195,12 +208,24 @@ em { font-style: normal; }
   .pos { word-break: keep-all; }
 
   .page { padding: 0 20px; }
-  .stage-top { display: grid; grid-template-columns: 1fr auto; padding-top: 24px; }
+  .stage-top { display: grid; grid-template-columns: 1fr auto; }
   .stage-top > * { grid-column: 1 / -1; }
-  .stage-top > p:first-child { grid-column: 1; }
   .stage-top > .header-right { grid-column: 2; }
 
-  .hero-logo { width: 82%; height: auto; margin: 110px auto 130px; }
+  .stage-top { position: relative; padding-top: 0; }
+  .stage-top > .header-left, .stage-top > .header-right {
+    position: absolute; top: 14px; color: var(--fg); white-space: nowrap; font-size: 12px;
+  }
+  .stage-top > .header-left { left: 0; }
+  .stage-top > .header-right { right: 0; }
+  .hero-cover { position: relative; margin: 0 -20px; aspect-ratio: 1920 / 1063; }
+  /* 로고: 표지 사진 위 피그마 위치 그대로 (사진 폭 = 화면 폭) */
+  .hero-logo {
+    position: absolute;
+    left: calc(100vw * 577 / 1920 - 20px); top: calc(100vw * 365 / 1920);
+    width: calc(100vw * 766 / 1920); height: calc(100vw * 190 / 1920);
+  }
+  .stage-top > h2:first-of-type { margin-top: 64px; }
   .profile-info { display: grid; gap: 14px; margin-top: 24px; }
   .profile-info div { display: flex; align-items: baseline; flex-wrap: wrap; column-gap: 12px; }
   .profile-info dt { width: 52px; }

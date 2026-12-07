@@ -52,6 +52,7 @@ assets/             이미지 (아래 표대로 피그마에서 내보내기)
   - **View Work** 버튼은 EDITORIAL을 뺀 작업에 보입니다. `link`에 주소를 넣으면 새 탭으로 열립니다.
   - `noDetail: true`인 작업은 카드만 보이고 클릭되지 않습니다 (예: 아이콘 디자인).
 - **프로필, 학력, 경력, 툴, Instagram/LinkedIn 주소**: `index.html` (`style="--x:..;--y:.."`가 피그마 좌표)
+- 표지: `assets/cover.jpg`(사진), `assets/hero-logo.png`(손글씨 로고). 로고가 써지는 속도는 `js/logo-write.js`의 `SPEED`로 조절합니다.
 - 상세 화면 오른쪽 위 Little Spark 로고를 누르면 첫 화면 맨 위로 돌아갑니다.
 
 ## 3. GitHub Pages로 배포

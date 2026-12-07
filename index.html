@@ -16,10 +16,16 @@
 <div class="page" id="top">
   <!-- ===== 피그마 main 프레임: 상단 ~ Works 탭 ===== -->
   <div class="stage stage-top">
-    <p class="pos t-30" style="--x:100;--y:113">2026 Design Portfolio</p>
-    <p class="pos t-30 header-right" style="--x:1636;--y:113">Yoon chaewon</p>
+    <!-- 표지: 사진(0,0 1920×1063) + Little Spark 손글씨 로고(577,365 766×190) -->
+    <div class="pos hero-cover" style="--x:0;--y:0;--w:1920;--h:1063">
+      <img src="assets/cover.jpg" alt="" />
+    </div>
+    <div class="pos hero-logo" style="--x:577;--y:365;--w:766;--h:190" data-write="assets/hero-logo.png">
+      <img src="assets/hero-logo.png" alt="Little Spark" />
+    </div>
 
-    <img class="pos hero-logo" style="--x:522;--y:399" src="assets/logo.png" alt="Little Spark" />
+    <p class="pos t-30 header-left" style="--x:100;--y:65">2026 Design Portfolio</p>
+    <p class="pos t-30 header-right" style="--x:1636;--y:65">Yoon chaewon</p>
 
     <h2 class="pos t-70 w-600" style="--x:197;--y:1145">Profile</h2>
     <dl class="profile-info">
@@ -128,5 +134,6 @@
 
   <script src="js/projects.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/logo-write.js"></script>
 </body>
 </html>
