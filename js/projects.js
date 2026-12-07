@@ -35,7 +35,7 @@ const PROJECTS = [
       desc: "타인과의 비교에서 오는 감정을 이해하고, 다른 사\n람의 성장 과정을 참고해 AI와 함께 나만의 목표를 \n설정하고 실천하며 성장하도록 돕는 서비스입니다.",
       descWidth: 453,
       button: 454,
-      link: "",
+      link: "https://yundaeun8291.github.io/compass-website/?rev=eb71ff4",
       image: "",
       media: [0, 180, 1282, 721],
       meta: [
@@ -263,7 +263,7 @@ const PROJECTS = [
       desc: "꽃의 생명력을 모티프로 한 마몽드의 브랜드 철학\n을 3D 모션으로 표현한 타이틀 시퀀스입니다. 자\n연 속에서 제품들이 춤추듯 어우러지며 꽃을 이루\n는 과정을 통해 화사하고 몽환적인 브랜드 이미지\n를 전달합니다.",
       descWidth: 442,
       button: 464,
-      link: "",
+      link: "https://youtu.be/30JRCsAjNSI",
       image: "",
       media: [0, 180, 1281, 721],
       meta: [
