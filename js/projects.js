@@ -171,12 +171,7 @@ const PROJECTS = [
       title: "크리스찬 디올 리플렛",
       desc: "타인과의 비교에서 오는 감정을 이해하고, 다른 사람의 성장 과정을 참고해 AI와 함께 나만의 목표를 설정하고 실천하며 성장하도록 돕는 서비스입니다.",
       link: "",
-      images: [
-        "assets/details/dior-1.png",
-        "assets/details/dior-2.png",
-        "assets/details/dior-3.png",
-        "assets/details/dior-4.png",
-      ],
+      images: ["assets/details/dior.png"],
       meta: [
         ["프로젝트 유형", "개인 프로젝트"],
         ["제작 기간", "2024.05 – 2024.06"],
@@ -212,12 +207,7 @@ const PROJECTS = [
       title: "북커버 리디자인",
       desc: "타인과의 비교에서 오는 감정을 이해하고, 다른 사람의 성장 과정을 참고해 AI와 함께 나만의 목표를 설정하고 실천하며 성장하도록 돕는 서비스입니다.",
       link: "",
-      images: [
-        "assets/details/bookcover-1.png",
-        "assets/details/bookcover-2.png",
-        "assets/details/bookcover-3.png",
-        "assets/details/bookcover-4.png",
-      ],
+      images: ["assets/details/bookcover.png"],
       meta: [
         ["프로젝트 유형", "개인 프로젝트"],
         ["제작 기간", "2024.04 – 2024.05"],

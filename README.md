@@ -35,8 +35,8 @@ assets/             이미지 (아래 표대로 피그마에서 내보내기)
 | `assets/works/icon.png` | editorial › 아이콘 디자인 카드 썸네일 |
 | `assets/works/mamonde.png` | video › 마몽드 카드 썸네일 |
 | `assets/works/ourbakery.png` | video › 아우어베이커리 카드 썸네일 |
-| `assets/details/dior-1.png` ~ `dior-4.png` | 디올_상세 › 표지 / 접힌 / 바깥면 / 안쪽면 목업 (좌상, 우상, 좌하, 우하 순서) |
-| `assets/details/bookcover-1.png` ~ `bookcover-4.png` | 북커버_상세 › 앞면 / 2권 3 / 2권2 / 양면 목업 (좌상, 우상, 좌하, 우하 순서) |
+| `assets/details/dior.png` | 디올_상세 › 리플렛 목업 4컷을 한 장으로 합친 이미지 |
+| `assets/details/bookcover.png` | 북커버_상세 › 북커버 목업 4컷을 한 장으로 합친 이미지 |
 | `assets/details/compass-leaflet.png` | 컴패스리플렛_상세 › `컴패스리플렛목업2 1` |
 
 > 상세 화면은 `detail.images`가 비어 있으면 카드 썸네일을 크게 보여 줍니다. 상세용 이미지를 따로 쓰려면 `js/projects.js`에서 그 작업의 `images`에 경로를 넣어 주세요.
