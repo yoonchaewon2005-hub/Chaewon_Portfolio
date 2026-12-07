@@ -257,8 +257,8 @@ h2, p { margin: 0; }
 .view-work {
   margin-top: calc(54 * var(--u));
   align-self: flex-start;
-  display: inline-flex; align-items: center; justify-content: space-between;
-  width: max(calc(188 * var(--u)), 118px);
+  display: inline-flex; align-items: center;
+  gap: max(calc(11 * var(--u)), 8px);
   height: max(calc(54 * var(--u)), 40px);
   padding-inline: max(calc(19 * var(--u)), 13px) max(calc(19.5 * var(--u)), 13px);
   border: 1px solid var(--fg); border-radius: 999px;
