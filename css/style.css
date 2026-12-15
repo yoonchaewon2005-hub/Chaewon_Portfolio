@@ -88,7 +88,7 @@ em { font-style: normal; }
 
   .stage-top { height: calc(3659 * var(--u)); }
 
-  .profile-photo { width: calc(539 * var(--u)); height: calc(674 * var(--u)); object-fit: cover; }
+  .profile-photo { width: calc(294 * var(--u)); height: calc(368 * var(--u)); object-fit: cover; }
 
   /* Education / Experiences: 연도 x0, 내용 x147, 줄 간격 30 */
   .timeline { display: grid; row-gap: calc(30 * var(--u)); }
