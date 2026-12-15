@@ -92,7 +92,7 @@ em { font-style: normal; }
 
   /* Education / Experiences: 연도 x0, 내용 x147, 줄 간격 30 */
   .timeline { display: grid; row-gap: calc(30 * var(--u)); }
-  .timeline li { display: grid; grid-template-columns: calc(147 * var(--u)) auto; }
+  .timeline li { display: grid; grid-template-columns: calc(147 * var(--u)) auto; height: calc(31 * var(--u)); align-items: center; }
   .timeline strong { font-weight: 600; }
 
   .tabs button { font-weight: 600; transition: color .2s; }

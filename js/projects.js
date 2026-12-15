@@ -107,7 +107,7 @@ const PROJECTS = [
       desc: "AirMate는 무인 에어택시가 상용화된 2060년대\n를 가상으로 설정한 승객 안심 서비스입니다. 이동 \n시간의 단축과 승객의 심리적 안정감을 고려하여 \n효율적이고 편안한 비행 경험을 제안합니다.",
       descWidth: 442,
       button: 454,
-      link: "",
+      link: "https://yoonchaewon2005-hub.github.io/AIRMATE/",
       image: "",
       media: [0, 180, 1281, 721],
       meta: [
@@ -128,7 +128,7 @@ const PROJECTS = [
       desc: "에스쁘아의 자유로운 자기표현을 중심으로 기획한 \n브랜드 캠페인입니다. 기존 메이크업의 틀에서 벗\n어나 글리터를 활용해 자신만의 아름다움을 발견\n하고 표현하는 경험을 제안합니다.",
       descWidth: 447,
       button: 454,
-      link: "",
+      link: "https://yoonchaewon2005-hub.github.io/ESPOIR_campaign/",
       image: "",
       media: [0, 180, 1281, 721],
       meta: [
@@ -219,7 +219,7 @@ const PROJECTS = [
       meta: [
         ["프로젝트 유형", "개인 프로젝트", 775],
         ["제작 기간", "2026.11", 835],
-        ["담당 역할", "기획, 리플렛 디자인", 900],
+        ["담당 역할", "리플렛 디자인", 900],
       ],
     },
   },
