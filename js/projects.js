@@ -28,7 +28,7 @@ const PROJECTS = [
     thumb: "assets/works/compass.png",
     titleImg: "assets/titles/compass.png",
     titleImgSize: [354, 191],
-    introX: 96,
+    introX: 100,
     summary: "타인과의 비교에서 오는 감정을 이해하고, 다른 사람의 성장 과정을 참고해 \nAI와 함께 나만의 목표를 설정하고 실천하며 성장하도록 돕는 서비스입니다.",
     detail: {
       title: "COMPASS",
@@ -41,7 +41,7 @@ const PROJECTS = [
       meta: [
         ["프로젝트 유형", "팀 프로젝트", 716],
         ["제작 기간", "2026.09 – 2026.11", 776],
-        ["담당 역할", "프로젝트 총괄(팀장), \nUI/UX 디자인, 인쇄물 디자인", 841],
+        ["담당 역할", "프로젝트 총괄(팀장), 도입 영상 편집, \nUI/UX 디자인, 리플렛 디자인", 841],
       ],
     },
   },
@@ -53,7 +53,7 @@ const PROJECTS = [
     thumb: "assets/works/10x10.png",
     titleImg: "assets/titles/10x10.png",
     titleImgSize: [672, 136],
-    introX: 95,
+    introX: 100,
     summary: "취향 기반 탐색 경험을 강화하고 정보 접근성을 개선하여, 사용자가 원하는 상품을 \n더욱 편리하게 발견할 수 있도록 서비스를 리디자인했습니다.",
     detail: {
       title: "10x10 리뉴얼 디자인",
@@ -78,8 +78,8 @@ const PROJECTS = [
     thumb: "assets/works/nolyuk.png",
     titleImg: "assets/titles/new-app-service.png",
     titleImgSize: [572, 136],
-    introX: 95,
-    summary: "실전 시뮬레이션과 감정 케어를 통해 거절에 대한 두려움을 극복하고, \n반복 훈련과 심리적 피드백으로 건강한 소통 습관과 마음의 근력을 기르는 서비스입니다.",
+    introX: 100,
+    summary: "실전 시뮬레이션과 감정 케어를 통해 거절에 대한 두려움을 극복하고, 반복 훈련\n과 심리적 피드백으로 건강한 소통 습관과 마음의 근력을 기르는 서비스입니다.",
     detail: {
       title: "NO력 앱서비스",
       desc: "NO력은 거절에 대한 두려움과 소통의 어려움을 \n겪는 사회초년생을 위한 실전 훈련 서비스입니다. \n상황별 시뮬레이션과 감정 케어, 반복 훈련을 통해 \n거절에 대한 부담을 줄이고 건강한 소통 습관을 형\n성하도록 돕습니다.",
@@ -149,7 +149,7 @@ const PROJECTS = [
       desc: "윤고딕과 Baskerville의 조형적 특징을 분석한 \n타이포그래피 에세이입니다. 자간과 행간, 크기\n와 무게, 질감, 형태, 컬러 등 다양한 시각 요소의 \n표현 원리를 편집디자인으로 구현했습니다.",
       descWidth: 435,
       button: 454,
-      link: "",
+      link: "https://yoonchaewon2005-hub.github.io/Typography_Essay_CW/index.html",
       image: "",
       media: [0, 179, 1282, 722],
       meta: [

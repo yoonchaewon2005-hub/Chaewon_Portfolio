@@ -50,6 +50,7 @@ em { font-style: normal; }
 .t-30 { font-size: calc(30 * var(--u)); }
 .t-35 { font-size: calc(35 * var(--u)); }
 .t-40 { font-size: calc(40 * var(--u)); }
+.t-55 { font-size: calc(55 * var(--u)); }
 .t-70 { font-size: calc(70 * var(--u)); }
 .w-500 { font-weight: 500; }
 .w-600 { font-weight: 600; }
@@ -86,7 +87,7 @@ em { font-style: normal; }
   /* 피그마 줄바꿈 그대로: "\n"마다 한 줄 */
   .lines > span { display: block; white-space: pre; }
 
-  .stage-top { height: calc(3659 * var(--u)); }
+  .stage-top { height: calc(3363 * var(--u)); }
 
   .profile-photo { width: calc(294 * var(--u)); height: calc(368 * var(--u)); object-fit: cover; }
 
@@ -108,8 +109,8 @@ em { font-style: normal; }
   .card-thumb { height: calc(470 * var(--u)); }
   .card-caption { margin-top: calc(21 * var(--u)); height: calc(31 * var(--u)); }
 
-  /* Footer: 마지막 카드 아래 275, 높이 242 (피그마 main 프레임 끝까지) */
-  .stage-footer { margin-top: calc(275 * var(--u)); height: calc(242 * var(--u)); }
+  /* Footer: 마지막 카드 아래 275, 높이 245 (피그마 main 프레임 끝까지) */
+  .stage-footer { margin-top: calc(275 * var(--u)); height: calc(245 * var(--u)); }
   .line-short { width: calc(245 * var(--u)); height: 1px; background: var(--fg); }
   .line-long { width: calc(1720.5 * var(--u)); height: 1px; background: #3a3a3a; }
   .sns-arrow { width: calc(18.5 * var(--u)); height: calc(18.5 * var(--u)); }
@@ -204,6 +205,7 @@ em { font-style: normal; }
   .t-35 { font-size: 20px; }
   .t-40 { font-size: 24px; }
   .t-70 { font-size: 36px; }
+  .t-55 { font-size: 30px; }
   .lines > span { display: inline; }
   .pos { word-break: keep-all; }
 
