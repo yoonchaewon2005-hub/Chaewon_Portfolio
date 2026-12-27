@@ -108,7 +108,7 @@ const PROJECTS = [
       descWidth: 442,
       button: 454,
       link: "https://yoonchaewon2005-hub.github.io/AIRMATE/",
-      image: "",
+      image: "assets/details/airmate.jpg",
       media: [0, 180, 1281, 721],
       meta: [
         ["프로젝트 유형", "개인 프로젝트", 751],
@@ -122,7 +122,7 @@ const PROJECTS = [
     category: "web",
     title: "에스쁘아 캠페인",
     tag: "BX",
-    thumb: "assets/works/espoir.png",
+    thumb: "assets/works/espoir.jpg",
     detail: {
       title: "에스쁘아 브랜드 캠페인",
       desc: "에스쁘아의 자유로운 자기표현을 중심으로 기획한 \n브랜드 캠페인입니다. 기존 메이크업의 틀에서 벗\n어나 글리터를 활용해 자신만의 아름다움을 발견\n하고 표현하는 경험을 제안합니다.",
@@ -285,7 +285,7 @@ const PROJECTS = [
       descWidth: 442,
       button: 454,
       link: "",
-      image: "",
+      image: "assets/details/ourbakery.jpg",
       media: [0, 180, 1281, 721],
       meta: [
         ["프로젝트 유형", "개인 프로젝트", 751],
