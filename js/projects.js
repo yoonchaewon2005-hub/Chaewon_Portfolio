@@ -143,14 +143,14 @@ const PROJECTS = [
     category: "web",
     title: "타이포그래피 에세이",
     tag: "Web",
-    thumb: "assets/works/typography.png",
+    thumb: "assets/works/typography.jpg",
     detail: {
       title: "타이포그래피 에세이",
       desc: "윤고딕과 Baskerville의 조형적 특징을 분석한 \n타이포그래피 에세이입니다. 자간과 행간, 크기\n와 무게, 질감, 형태, 컬러 등 다양한 시각 요소의 \n표현 원리를 편집디자인으로 구현했습니다.",
       descWidth: 435,
       button: 454,
       link: "https://yoonchaewon2005-hub.github.io/Typography_Essay_CW/index.html",
-      image: "",
+      image: "assets/details/typography.png",
       media: [0, 179, 1282, 722],
       meta: [
         ["프로젝트 유형", "개인 프로젝트", 751],
