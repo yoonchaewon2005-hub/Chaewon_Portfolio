@@ -53,7 +53,7 @@ const PROJECTS = [
     category: "uiux",
     title: "10x10 아이콘 리뉴얼",
     tag: "UI/UX",
-    thumb: "assets/works/10x10.png",
+    thumb: "assets/works/10x10.jpg",
     titleImg: "assets/titles/10x10.png",
     titleImgSize: [672, 136],
     introX: 100,
@@ -64,7 +64,7 @@ const PROJECTS = [
       descWidth: 442,
       button: 470,
       link: "",
-      image: "",
+      image: "assets/details/10x10.jpg",
       media: [0, 180, 1280, 721],
       meta: [
         ["프로젝트 유형", "개인 프로젝트", 751],
@@ -261,7 +261,7 @@ const PROJECTS = [
     category: "editorial",
     title: "아이콘 디자인",
     tag: "Icon",
-    thumb: "assets/works/icon.png",
+    thumb: "assets/works/icon.jpg",
     noDetail: true, // 상세 페이지 없음 (카드만 표시)
   },
   {
