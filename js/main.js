@@ -66,6 +66,24 @@
     const thumb = document.createElement("div");
     thumb.className = "card-thumb";
     thumb.appendChild(makeImg(p.thumb, p.title));
+    // 마우스를 올렸을 때 (피그마 '… 호버' 프레임): 흰색 75% + 가운데 제목·설명
+    if (p.hover) {
+      const hv = document.createElement("div");
+      hv.className = "card-hover";
+      hv.setAttribute("aria-hidden", "true");
+      const box = document.createElement("div");
+      box.className = "card-hover-box";
+      box.style.setProperty("--w", p.hover.width);
+      const t = document.createElement("p");
+      t.className = "card-hover-title t-50 w-700";
+      t.textContent = p.hover.title;
+      const d = document.createElement("p");
+      d.className = "card-hover-desc t-20 w-500 lh-16 lines";
+      setLines(d, p.hover.desc);
+      box.append(t, d);
+      hv.appendChild(box);
+      thumb.appendChild(hv);
+    }
     const cap = document.createElement("div");
     cap.className = "card-caption";
     cap.innerHTML = `<span class="card-title t-25 w-600"></span><span class="card-tag t-20"></span>`;
@@ -152,6 +170,17 @@
     }
     const [mx, my, mw, mh] = d.media;
     media.appendChild(place(makeImg(d.image || p.thumb, d.title), mx, my, mw, mh));
+    // 상세 이미지를 누르면 View Work와 같은 링크로 (링크가 없으면 아무 일 없음, 호버 효과 없음)
+    if (d.link) {
+      const a = document.createElement("a");
+      a.className = "media-link";
+      a.href = d.link;
+      a.target = "_blank";
+      a.rel = "noopener";
+      a.setAttribute("aria-label", `${d.title} 보러 가기 (새 탭)`);
+      while (media.firstChild) a.appendChild(media.firstChild);
+      media.appendChild(a);
+    }
 
     // 글 (일반: x1378 / EDITORIAL: x1280)
     const infoX = editorial ? 1280 : 1378;

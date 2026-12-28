@@ -9,9 +9,10 @@
  *  title/tag : 카드 아래 제목 / 오른쪽 작은 태그
  *  thumb     : 카드 썸네일 (835×470)
  *  titleImg, titleImgSize, introX, summary : UI/UX 탭 왼쪽 필기체 타이틀·소개 문구
+ *  hover     : 썸네일에 마우스를 올렸을 때 (피그마 '… 호버' 프레임) 제목·설명·글상자 폭
  *  noDetail  : true면 상세 페이지 없이 카드만 보여 줌
  *  detail    : 상세 화면
- *     title, link(View Work 버튼 주소)
+ *     title, link(View Work 버튼 + 상세 이미지를 눌렀을 때 열리는 주소)
  *     desc      : 설명. "\n" 위치가 피그마와 같은 줄바꿈입니다 (모바일에서는 자연스럽게 이어짐)
  *     descWidth : 설명 글상자 폭
  *     button    : View Work 버튼 y좌표 (null이면 버튼 없음 = EDITORIAL)
@@ -22,6 +23,7 @@
 const PROJECTS = [
   {
     id: "compass",
+    hover: { title: "COMPASS", desc: "타인과의 비교에서 오는 감정을 이해하고, 다른 사람의 성장\n을 참고해 AI와 함께 나만의 목표 설정과 실천을 돕는 서비스", width: 473 },
     category: "uiux",
     title: "신규 앱서비스 제안 ‘COMPASS’· Team",
     tag: "UI/UX",
@@ -47,6 +49,7 @@ const PROJECTS = [
   },
   {
     id: "10x10",
+    hover: { title: "텐바이텐 리뉴얼 디자인", desc: "기존의 텐바이텐을 취향 기반의 상품 탐색과 사용자 간 소통이 \n가능한 커뮤니티 중심의 서비스로 리디자인한 프로젝트", width: 490 },
     category: "uiux",
     title: "10x10 아이콘 리뉴얼",
     tag: "UI/UX",
@@ -72,6 +75,7 @@ const PROJECTS = [
   },
   {
     id: "nolyuk",
+    hover: { title: "NO력", desc: "거절과 소통에 어려움을 겪는 사회초년생을 위한 \n실전 훈련과 정서적 케어로 회복하는 서비스", width: 378 },
     category: "uiux",
     title: "신규 앱서비스 제안 ‘NO력’ · Team",
     tag: "UI/UX",
@@ -98,6 +102,7 @@ const PROJECTS = [
   },
   {
     id: "airmate",
+    hover: { title: "AirMate", desc: "2060년대 무인 에어택시 이용 환경을 가정해 직관적인 \n비행 정보와 맞춤형 편의 기능을 제공하는 승객 안심 서비스", width: 460 },
     category: "web",
     title: "무인 에어택시 승객 안심 서비스",
     tag: "GUI",
@@ -119,6 +124,7 @@ const PROJECTS = [
   },
   {
     id: "espoir",
+    hover: { title: "에스쁘아 브랜드 캠페인", desc: "다양한 피부와 취향을 가진 사람들이 글리터를 이용해 \n자신이 원하는 모습을 표현하는 브랜드 캠페인", width: 482 },
     category: "web",
     title: "에스쁘아 캠페인",
     tag: "BX",
@@ -140,6 +146,7 @@ const PROJECTS = [
   },
   {
     id: "typography",
+    hover: { title: "타이포그래피 에세이", desc: "윤고딕과 Baskerville의 조형적 특징과 타이포그래피의 \n표현 원리를 시각화한 인터랙티브 웹사이트", width: 435 },
     category: "web",
     title: "타이포그래피 에세이",
     tag: "Web",
@@ -161,6 +168,7 @@ const PROJECTS = [
   },
   {
     id: "abba",
+    hover: { title: "ABBA 가상 콘서트 웹사이트", desc: "팝 그룹 ABBA의 가상 콘서트를 주제로, \n공연 관람의 설렘과 현장감을 담아낸 체험형 웹사이트", width: 573 },
     category: "web",
     title: "ABBA 가상 콘서트 체험형 웹사이트",
     tag: "Web",
@@ -182,6 +190,7 @@ const PROJECTS = [
   },
   {
     id: "dior",
+    hover: { title: "크리스찬 디올 리플렛", desc: "디올의 생애와 디자인 철학, \n독창적인 패션 미학을 시각적으로 담아낸 리플렛", width: 482 },
     category: "editorial",
     title: "크리스찬 디올 소개 리플렛",
     tag: "Leaflet",
@@ -203,6 +212,7 @@ const PROJECTS = [
   },
   {
     id: "compass-leaflet",
+    hover: { title: "COMPASS 소개 리플렛", desc: "나침반을 모티프로 서비스의 기획 의도와 핵심 기능을 시각화한 리플렛", width: 564 },
     category: "editorial",
     title: "COMPASS 소개 리플렛",
     tag: "Leaflet",
@@ -225,6 +235,7 @@ const PROJECTS = [
   },
   {
     id: "bookcover",
+    hover: { title: "북커버 리디자인", desc: "소설 『오늘 밤, 세계에서 이 사랑이 사라진다 해도』의 \n정서와 분위기를 재해석한 북커버 디자인", width: 482 },
     category: "editorial",
     title: "북커버 리디자인",
     tag: "Bookcover",
@@ -246,6 +257,7 @@ const PROJECTS = [
   },
   {
     id: "icon",
+    hover: { title: "아이콘 디자인", desc: "다양한 베이커리 종류를 아이콘으로 시각화한 디자인", width: 482 },
     category: "editorial",
     title: "아이콘 디자인",
     tag: "Icon",
@@ -254,6 +266,7 @@ const PROJECTS = [
   },
   {
     id: "mamonde",
+    hover: { title: "마몽드 타이틀 시퀀스", desc: "꽃의 생명력을 모티프로 마몽드의 브랜드 철학과 \n몽환적인 이미지를 표현한 3D 모션 영상", width: 482 },
     category: "video",
     title: "마몽드 타이틀 시퀀스",
     tag: "3D Motion",
@@ -275,6 +288,7 @@ const PROJECTS = [
   },
   {
     id: "ourbakery",
+    hover: { title: "OURbakery 타이틀 시퀀스", desc: "대표 메뉴와 공간의 분위기를 통해 \n아우어베이커리의 브랜드 매력을 전달하는 홍보 영상", width: 580 },
     category: "video",
     title: "아우어베이커리 타이틀 시퀀스",
     tag: "Video",
@@ -284,7 +298,7 @@ const PROJECTS = [
       desc: "아우어베이커리의 브랜드를 홍보하기 위해 제작\n한 타이틀 시퀀스입니다. 여러 지점을 직접 촬영하\n고 대표 메뉴와 매장 분위기를 담아 브랜드의 매력\n을 시각적으로 전달했습니다.",
       descWidth: 442,
       button: 454,
-      link: "",
+      link: "https://youtu.be/ogSingqVGDA?si=AvDJgoE-pIq5sFV1",
       image: "assets/details/ourbakery.jpg",
       media: [0, 180, 1281, 721],
       meta: [
