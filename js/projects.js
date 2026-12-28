@@ -89,7 +89,7 @@ const PROJECTS = [
       desc: "NO력은 거절에 대한 두려움과 소통의 어려움을 \n겪는 사회초년생을 위한 실전 훈련 서비스입니다. \n상황별 시뮬레이션과 감정 케어, 반복 훈련을 통해 \n거절에 대한 부담을 줄이고 건강한 소통 습관을 형\n성하도록 돕습니다.",
       descWidth: 442,
       button: 469,
-      link: "",
+      link: "https://yoonchaewon2005-hub.github.io/NO-RYEOK/main.html",
       image: "",
       media: [0, 180, 1281, 721],
       meta: [
