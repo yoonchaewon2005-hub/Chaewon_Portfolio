@@ -150,7 +150,7 @@ const PROJECTS = [
       descWidth: 435,
       button: 454,
       link: "https://yoonchaewon2005-hub.github.io/Typography_Essay_CW/index.html",
-      image: "assets/details/typography.png",
+      image: "assets/works/typography.jpg",
       media: [0, 179, 1282, 722],
       meta: [
         ["프로젝트 유형", "개인 프로젝트", 751],
