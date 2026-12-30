@@ -178,7 +178,7 @@ const PROJECTS = [
       desc: "ABBA의 가상 콘서트를 주제로 제작한 인터랙티브 \n웹사이트입니다. 콘서트 좌석 선택, 대표곡 소개, 굿\n즈 탐색 및 구매 등 다양한 인터랙션을 통해 실제 콘\n서트를 즐기는 듯한 몰입감 있는 경험을 제안합니다.",
       descWidth: 463,
       button: 454,
-      link: "https://www.figma.com/proto/CA5Vv88ZaK1RE1fxzevwu2/ABBAnite_%EC%9C%A4%EC%B1%84%EC%9B%90?node-id=283-457&viewport=1971%2C655%2C0.11&t=YCCnGnNbjC83z5Ol-1&scaling=contain&content-scaling=fixed&page-id=0%3A1",
+      link: "https://yoonchaewon2005-hub.github.io/ABBAnite/#main",
       image: "",
       media: [0, 179, 1282, 722],
       meta: [
